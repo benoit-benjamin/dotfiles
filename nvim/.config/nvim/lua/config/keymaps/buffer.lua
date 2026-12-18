@@ -16,6 +16,20 @@ local keymaps = {
         command     = "<cmd>q<CR>",
         description = "Closes the current buffer",
         silent      = true
+    },
+    bnext = {
+        modes       = { 'n' },
+        map         = "<Tab>",
+        command     = "<cmd>bnext<CR>",
+        description = "Focuses the next buffer",
+        silent      = true 
+    },
+    bprev = {
+        modes       = { 'n' },
+        map         = "<S-Tab>",
+        command     = "<cmd>bprev<CR>",
+        description = "Focuses the previous buffer",
+        silent      = true
     }
 }
 
